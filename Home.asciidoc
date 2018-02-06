@@ -3,6 +3,7 @@ Welcome to the Data_Structures_CPP wiki!
 Linked List:
 
 Hello! In case you are starting to learn about Linked List, I have created this program with all possible functions with linked list. Here are the functions:
+
 1. deleteNode(value) : Deletes node with the given value.
 2. insertNode(value): assuming that the list is sorted, it inserts the value before a value bigger than itself.
 3. reverseList(): Reverse elements in a linked list.
