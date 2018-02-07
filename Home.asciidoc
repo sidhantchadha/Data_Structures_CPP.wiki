@@ -19,3 +19,13 @@ Hello! In case you are starting to learn about Linked List, I have created this 
 13. deleteAtPosition(index): Deletes the value at the given index from the list. 
 14. appendNode(value): Pushes the value to the end of the list.
 15. display(): Displays the elements of the list at any given point.
+
+Stack:
+This is a basic Stack implementation using Arrays and is trivial for job interviews. But still, you should know.
+The following operations have been implemented:
+1. push(value) : Pushes an element to the list. Stack follows LIFO.
+2. pop(): Pops the topmost or most recently added element from the list.
+3. isEmpty(): Checks is stack is empty.
+4. isFull(): Checks is stack is full
+5. display(): Displays the elements in stack list.
+6. isBalanced(): Common job interview question. Checks if the provided string has balanced parentheses.
