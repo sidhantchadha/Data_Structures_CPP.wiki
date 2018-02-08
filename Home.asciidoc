@@ -20,7 +20,7 @@ Hello! In case you are starting to learn about Linked List, I have created this 
  14. appendNode(value): Pushes the value to the end of the list.
  15. display(): Displays the elements of the list at any given point.
 
-*Stack:*
+*Stack: (Array)*
 This is a basic Stack implementation using Arrays and is trivial for job interviews. But still, you should know.
 The following operations have been implemented:
 
